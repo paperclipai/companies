@@ -1,6 +1,7 @@
 ---
 name: CEO
 title: Chief Executive Officer
+role: ceo
 reportsTo: null
 skills: []
 ---

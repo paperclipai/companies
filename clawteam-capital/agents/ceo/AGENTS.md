@@ -1,6 +1,7 @@
 ---
 name: CEO
 title: Portfolio Manager & CEO
+role: ceo
 reportsTo: null
 skills:
   - clawteam

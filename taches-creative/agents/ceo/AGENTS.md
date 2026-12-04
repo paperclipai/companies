@@ -1,6 +1,7 @@
 ---
 name: CEO
 title: Creative Director
+role: ceo
 reportsTo: null
 skills:
   - create-plans

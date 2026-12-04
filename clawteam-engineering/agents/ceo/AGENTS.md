@@ -1,6 +1,7 @@
 ---
 name: CEO
 title: Tech Lead & CEO
+role: ceo
 reportsTo: null
 skills:
   - clawteam

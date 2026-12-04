@@ -1,6 +1,7 @@
 ---
 name: CEO
 title: Principal Investigator & CEO
+role: ceo
 reportsTo: null
 skills:
   - clawteam

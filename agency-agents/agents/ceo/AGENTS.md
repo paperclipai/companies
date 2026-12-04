@@ -1,6 +1,7 @@
 ---
 name: CEO
 title: "Managing Director & CEO"
+role: ceo
 reportsTo: null
 ---
 
