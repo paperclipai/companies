@@ -1,6 +1,7 @@
 ---
 name: CEO
 title: Chief Intelligence Officer & CEO
+role: ceo
 reportsTo: null
 skills:
   - morning-brief

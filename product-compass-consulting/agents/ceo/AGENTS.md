@@ -1,6 +1,7 @@
 ---
 name: CEO
 title: Chief Product Officer & CEO
+role: ceo
 reportsTo: null
 skills:
   - paperclip

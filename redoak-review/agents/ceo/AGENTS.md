@@ -1,6 +1,7 @@
 ---
 name: CEO
 title: CEO / Lead Reviewer
+role: ceo
 reportsTo: null
 skills: []
 ---

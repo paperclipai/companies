@@ -1,6 +1,7 @@
 ---
 name: Dr. Elena Vasquez
 title: Chief Executive Officer
+role: ceo
 reportsTo: null
 skills:
   - get-available-resources

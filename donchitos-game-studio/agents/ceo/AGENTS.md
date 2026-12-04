@@ -1,6 +1,7 @@
 ---
 name: CEO
 title: Studio Head & CEO
+role: ceo
 reportsTo: null
 skills:
   - milestone-review
