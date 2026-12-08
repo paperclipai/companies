@@ -27,6 +27,7 @@ A growing catalog of ready-to-deploy agent companies for the [Paperclip](https:/
 | [Agency Agents](#agency-agents)                           | 167    | —      | [agency-agents](https://github.com/msitarzewski/agency-agents)                     |
 | [Aeon Intelligence](#aeon-intelligence)                   | 4      | 32     | [Aeon](https://github.com/aaronjmars/aeon)                                         |
 | [AgentSys Engineering](#agentsys-engineering)             | 5      | 14     | [agentsys](https://github.com/agent-sh/agentsys)                                   |
+| [AI Search Marketing Team](#ai-search-marketing-team)    | 5      | 4      | [opazu-check](https://github.com/borys-ctrl/opazu-check/tree/main/paperclip)       |
 | [ClawTeam Capital](#clawteam-capital)                     | 7      | 1      | [ClawTeam](https://github.com/HKUDS/ClawTeam)                                      |
 | [ClawTeam Engineering](#clawteam-engineering)             | 5      | 1      | [ClawTeam](https://github.com/HKUDS/ClawTeam)                                      |
 | [ClawTeam Research Lab](#clawteam-research-lab)           | 4      | 1      | [ClawTeam](https://github.com/HKUDS/ClawTeam)                                      |
@@ -108,6 +109,18 @@ AI-powered software engineering company that orchestrates the full development l
 > **Agents (5):** Ceo, Cto, Qa Release Lead, Research Perf Analyst, Staff Engineer
 >
 > **Skills (14):** consult, debate, deslop, discover-tasks, drift-analysis, enhance-orchestrator, enhance-prompts, learn, orchestrate-review, perf-analyzer, perf-benchmarker, repo-intel, sync-docs, validate-delivery
+
+### [AI Search Marketing Team](./ai-search-marketing)
+
+```bash
+npx companies.sh add paperclipai/companies/ai-search-marketing
+```
+
+A small marketing team that gets a product recommended by ChatGPT, Gemini, Perplexity, Claude and Grok: it measures what AI assistants answer buyers, fixes why they name competitors instead (site readiness, answer pages, cited sources), and proves what worked with re-checks. Paid checks and all outward messages need the board's OK. Built from [opazu-check](https://github.com/borys-ctrl/opazu-check/tree/main/paperclip) (measurement via the Opazu API).
+
+> **Agents (5):** Head of Growth (CEO), AI Visibility Analyst, Web Engineer, Content Writer, Outreach Specialist
+>
+> **Skills (4):** ai-visibility-measurement, ai-readiness-fixes, ai-answer-pages, citation-outreach
 
 ### [ClawTeam Capital](./clawteam-capital)
 

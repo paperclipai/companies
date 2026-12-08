@@ -1,0 +1,25 @@
+schema: paperclip/v1
+agents:
+  ceo:
+    inputs:
+      env:
+        OPAZU_API_KEY:
+          kind: secret
+          requirement: optional
+  ai-visibility-analyst:
+    inputs:
+      env:
+        OPAZU_API_KEY:
+          kind: secret
+          requirement: optional
+routines:
+  weekly-ai-visibility-cycle:
+    triggers:
+      - kind: schedule
+        cronExpression: "0 9 * * 1"
+        timezone: UTC
+  monthly-recheck:
+    triggers:
+      - kind: schedule
+        cronExpression: "0 9 1 * *"
+        timezone: UTC
